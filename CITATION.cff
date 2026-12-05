@@ -9,7 +9,7 @@ version: 1.0.0
 date-released: 2026-12-04
 url: "https://github.com/veejaymanu01/On-the-Mathematization-of-Cognitive-Processes"
 preferred-citation:
-  type: article
+  type: report
   authors:
     - family-names: "Santiago"
       given-names: "Manuel-Julián"
