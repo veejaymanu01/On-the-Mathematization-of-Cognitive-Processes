@@ -8,5 +8,15 @@ title: "On the Mathematization of Cognitive Processes"
 version: 1.0.0
 date-released: 2026-12-04
 url: "https://github.com/veejaymanu01/On-the-Mathematization-of-Cognitive-Processes"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Santiago"
+      given-names: "Manuel-Julián"
+      orcid: "https://orcid.org/0009-0002-4631-5246"
+  title: "On the Mathematization of Cognitive Processes"
+  year: 2026
+  url: "https://github.com/veejaymanu01/On-the-Mathematization-of-Cognitive-Processes"
+
 
 
