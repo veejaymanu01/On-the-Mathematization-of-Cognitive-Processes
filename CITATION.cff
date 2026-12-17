@@ -5,9 +5,16 @@ authors:
     given-names: "Manuel-Julián"
     orcid: "https://orcid.org/0009-0002-4631-5246"
 title: "On the Mathematization of Cognitive Processes"
-version: 1.0.0
-date-released: 2026-12-04
+version: 1.1.0
+date-released: 2026-12-16
 url: "https://github.com/veejaymanu01/On-the-Mathematization-of-Cognitive-Processes"
+keywords:
+  - mathematization
+  - in re structuralism
+  - indispensability argument
+  - cognitive science
+  - cognitive significance
+  - figuralism
 preferred-citation:
   type: report
   authors:
@@ -15,9 +22,10 @@ preferred-citation:
       given-names: "Manuel-Julián"
       orcid: "https://orcid.org/0009-0002-4631-5246"
   title: "On the Mathematization of Cognitive Processes"
-  journal: "GitHub"
+  journal: "Preprints.org / GitHub Repository"
   year: 2026
   url: "https://github.com/veejaymanu01/On-the-Mathematization-of-Cognitive-Processes"
+
 
 
 
