@@ -2,7 +2,7 @@
 
 **Author:** Manuel-Julián Santiago  
 **Affiliation:** Independent Researcher  
-**ORCID:** [0009-0002-4631-5246](https://orcid.org/0009-0002-4631-5246)
+**ORCID:** [0009-0002-4631-5246](https://orcid.org/0009-0002-4631-5246) 
 
 ## Overview
 
@@ -36,4 +36,5 @@ If you use the code, figures, or theoretical framework from this repository, ple
 ## License
 
 This project is licensed under the **MIT License** — see the [`LICENSE`](./LICENSE) file for details.
+
  
