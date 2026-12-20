@@ -11,7 +11,8 @@ This repository contains the formal models and computational notebooks accompany
 ## Repository Contents
 
 * **`Evolution of the Mathematization of Cognitive Processes.ipynb`** — Interactive notebook illustrating the historical and formal progression of mathematical modeling in cognitive science.
-* **`Computational implementation and structural visualization.ipynb`** — Computational implementation and structural visualization of Yablo’s (2023) quotient projection model and the figuralist subtraction test.
+* **`Computational implementation and structural visualization.ipynb`** — Contains a formal computational
+demonstration and illustrations of the structural argument developed in Section 3.
 
 * **`CITATION.cff`** — Citation metadata file for academic referencing.
 * **`LICENSE`** — MIT License governing the use of the code and materials.
